@@ -2,6 +2,7 @@
 - Currently learning about Applied AI.
 - Contributed to **OSS in webpack documentation, webpack-bundle-analyzer**. 
 - projects I have built -
+  1. **[Zeno](https://tryzeno.tech)** (hands-on developer learning platform where developers practice solving real-world issues in realistic codebases)
   1. **[PrepArchive](https://preparchive.in)** (crowdsourced platform of real interview questions shared by real candidates)
   2.  **[Senvy](https://senvy.vercel.app)** ( env sharing platform without leaking the secrets ) -> mini weekend project.
   3. **[ProjectCollab](https://projectcollab-web.vercel.app)** (a collaboration platform for developers to find teammates, join hackathons and ship projects )
